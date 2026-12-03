@@ -1,6 +1,6 @@
 {
   "name": "@zerobias-org/suite-nist-agent_identity_tenets",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "suite package for nist-agent_identity_tenets",
   "author": "team@zerobias.com",
   "license": "ISC",
