@@ -1,0 +1,27 @@
+# Security Assertion Markup Language (SAML)
+
+Suite package for **Security Assertion Markup Language (SAML)** in the ZeroBias catalog. SAML is an XML-based standard for exchanging authentication, attribute and authorization information between parties, widely used for web single sign-on. It is an OASIS Open standard.
+
+## What it includes
+
+| Component | What it is |
+|---|---|
+| Core | Syntax and semantics of assertions and request/response protocols. |
+| Bindings | How SAML messages are carried over transports such as HTTP. |
+| Profiles | Use cases such as Web Browser Single Sign-On and Single Logout. |
+| Metadata | Configuration data exchanged between identity and service providers. |
+
+## Official resources
+
+| Resource | Link |
+|---|---|
+| Standard page | https://www.oasis-open.org/standard/saml/ |
+| Official text (SAML 2.0) | https://docs.oasis-open.org/security/saml/v2.0/ |
+
+## Package
+
+| | |
+|---|---|
+| npm | `@zerobias-org/suite-oasisopen-saml` |
+| Package code | `oasisopen.saml` |
+| Files | `index.yml` (suite metadata), `logo.png` |
