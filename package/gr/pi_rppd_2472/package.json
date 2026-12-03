@@ -24,6 +24,7 @@
   "zerobias": {
     "package": "gr.pi_rppd_2472",
     "import-artifact": "suite",
-    "dataloader-version": "1.0.0"
+    "dataloader-version": "1.0.0",
+    "documentation": "README.md"
   }
 }

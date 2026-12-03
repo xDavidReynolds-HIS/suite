@@ -24,6 +24,7 @@
   "zerobias": {
     "package": "ar.men_2018_147_apn_pte",
     "import-artifact": "suite",
-    "dataloader-version": "1.0.0"
+    "dataloader-version": "1.0.0",
+    "documentation": "README.md"
   }
 }
